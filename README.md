@@ -6,7 +6,7 @@ Developer building practical tools for hotels, deals, and everyday automation. I
 
 ### 1. bridge-gui-9526 — Hotel ID Card Bridge
 
-A C# WinForms program for a hotel front desk. It reads Chinese ID cards with a 精伦 iDR210 reader and posts guest data to the hotel all-in-one terminal at `10.14.9.4:9526` for police-network upload.
+A C# WinForms program for a hotel front desk. It reads Chinese ID cards with a 精伦 iDR210 reader and posts guest data to the hotel all-in-one terminal for police-network upload. The terminal address is configurable in `config.txt` and is not hard-coded in this portfolio.
 
 - ID card read → name, gender, ethnicity, birthdate, address, ID number, issuing authority, validity dates, and ID photo
 - Floating window on the front-desk PC, with a clipboard window on right-click and a leaders list (searchable, click-to-copy)
