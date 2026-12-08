@@ -13,7 +13,7 @@ A C# WinForms program for a hotel front desk. It reads Chinese ID cards with a �
 - Runs on Windows 7 at a real front desk, built with `build_gui9526.bat`
 - Stack: C#, WinForms
 
-Status: in daily use. Source is developed locally; this repo is the portfolio home for it.
+Status: in daily use. A sanitized demo copy is in [`bridge-gui-9526/`](bridge-gui-9526/) in this repo — internal IPs, internal paths, and guest lists removed.
 
 ### 2. Super Wool Space / 超级羊毛空间 — Deals Radar
 
