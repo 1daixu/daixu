@@ -1,0 +1,4 @@
+facebox_ip=YOUR_TERMINAL_IP
+trigger_file=C:\Path\To\Your\PMS\card.ini
+silence=30
+duplicate=2
